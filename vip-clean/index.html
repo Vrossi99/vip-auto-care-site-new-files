@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>V.I.P Auto Care | Premium Car Wash & Auto Detailing in Wilmington, NC</title>
+<meta name="description" content="4.9-star rated premium auto detailing, hand wash, and full detail services in Wilmington, NC. Fair prices, friendly staff, open 7 days. Call (910) 405-8523.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          background: '#0a0a0a',
+          foreground: '#ffffff',
+          primary: '#cc1f1f',
+          card: '#161616',
+          secondary: '#1f1f1f',
+        },
+        fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+      }
+    }
+  }
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoBodyShop",
+  "name": "V.I.P Auto Care",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6402 Market St",
+    "addressLocality": "Wilmington",
+    "addressRegion": "NC",
+    "postalCode": "28405"
+  },
+  "telephone": "+1-910-405-8523",
+  "openingHours": "Mo-Sa 10:00-19:00, Su 12:00-17:00",
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "137" }
+}
+</script>
+<style>
+  html, body { overflow-x: hidden; background: #0a0a0a; }
+  .text-shadow-md { text-shadow: 0 2px 12px rgba(0,0,0,0.6); }
+  ::selection { background: #cc1f1f; color: #fff; }
+  /* Reveal on scroll */
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s cubic-bezier(0.22,1,0.36,1), transform .7s cubic-bezier(0.22,1,0.36,1); }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+  /* icon helper */
+  .ico { width: 1em; height: 1em; display: inline-block; vertical-align: -0.125em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+</style>
+</head>
+<body class="min-h-screen bg-background text-foreground font-sans">
+
+<!-- ===== HEADER ===== -->
+<header id="header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-white/5 bg-gradient-to-b from-black/80 to-transparent py-5">
+  <div class="container mx-auto px-4 md:px-6 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-3">
+      <img src="images/logo.jpg" alt="V.I.P Auto Care Logo" class="h-10 md:h-12 w-auto object-contain rounded">
+    </a>
+    <nav class="hidden lg:flex items-center gap-8">
+      <a href="#services" class="text-sm font-medium text-white/80 hover:text-white transition-all uppercase tracking-wider">Services</a>
+      <a href="#gallery" class="text-sm font-medium text-white/80 hover:text-white transition-all uppercase tracking-wider">Gallery</a>
+      <a href="#reviews" class="text-sm font-medium text-white/80 hover:text-white transition-all uppercase tracking-wider">Reviews</a>
+      <a href="#about" class="text-sm font-medium text-white/80 hover:text-white transition-all uppercase tracking-wider">Location & Hours</a>
+    </nav>
+    <div class="hidden lg:flex items-center gap-3">
+      <a href="https://www.instagram.com/vip.auto.care/" target="_blank" rel="noreferrer" aria-label="Instagram" class="text-white/60 hover:text-white transition-colors p-2">
+        <svg class="ico w-5 h-5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+      </a>
+      <a href="https://www.facebook.com/p/VIP-Auto-Care-61550199819080/" target="_blank" rel="noreferrer" aria-label="Facebook" class="text-white/60 hover:text-white transition-colors p-2">
+        <svg class="ico w-5 h-5" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+      <a href="tel:9104058523" class="flex items-center gap-2 bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded font-bold transition-transform hover:scale-105 active:scale-95 shadow-[0_0_20px_rgba(204,31,31,0.3)]">
+        <svg class="ico w-4 h-4" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>(910) 405-8523</span>
+      </a>
+    </div>
+    <button id="menuBtn" class="lg:hidden text-white p-2" aria-label="Toggle menu">
+      <svg class="ico w-6 h-6" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ===== MOBILE MENU ===== -->
+<div id="mobileMenu" class="hidden fixed inset-0 z-40 bg-background/95 backdrop-blur-xl pt-24 pb-6 px-6 flex-col justify-between lg:hidden">
+  <nav class="flex flex-col gap-6 mt-8">
+    <a href="#services" class="mobile-link text-2xl font-bold uppercase tracking-wide border-b border-white/10 pb-4">Services</a>
+    <a href="#gallery" class="mobile-link text-2xl font-bold uppercase tracking-wide border-b border-white/10 pb-4">Gallery</a>
+    <a href="#reviews" class="mobile-link text-2xl font-bold uppercase tracking-wide border-b border-white/10 pb-4">Reviews</a>
+    <a href="#about" class="mobile-link text-2xl font-bold uppercase tracking-wide border-b border-white/10 pb-4">Location & Hours</a>
+  </nav>
+  <div class="mb-10">
+    <p class="text-sm text-white/50 mb-4 uppercase tracking-widest">Call for an appointment</p>
+    <a href="tel:9104058523" class="flex items-center justify-center gap-3 bg-primary text-white w-full py-4 rounded font-bold text-lg mb-4">
+      <svg class="ico w-5 h-5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>(910) 405-8523</span>
+    </a>
+  </div>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="relative min-h-[100dvh] flex items-center pt-20 overflow-hidden">
+  <div class="absolute inset-0 z-0">
+    <img src="images/hero.jpg" alt="Luxury car detailing" class="w-full h-full object-cover object-center">
+    <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-transparent"></div>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-background"></div>
+  </div>
+  <div class="container relative z-10 mx-auto px-4 md:px-6">
+    <div class="max-w-3xl">
+      <div class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 backdrop-blur-md border border-white/10 mb-6">
+        <div class="flex text-primary">
+          <svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg>
+          <svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg>
+          <svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg>
+          <svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg>
+          <svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg>
+        </div>
+        <span class="text-sm font-medium text-white/90"><strong class="text-white">4.9/5</strong> from 137 Google Reviews</span>
+      </div>
+      <h1 class="reveal text-5xl md:text-7xl lg:text-8xl font-black uppercase tracking-tighter text-white leading-[0.9] mb-6 text-shadow-md">
+        Premium <br>
+        <span class="text-primary">Auto Detailing</span><br>
+        In Wilmington, NC
+      </h1>
+      <p class="reveal text-lg md:text-xl text-white/80 max-w-xl mb-10 font-light leading-relaxed">
+        The VIP treatment your vehicle deserves. Fair pricing, friendly staff, and the most meticulous detailing results in town. We do what the big franchises can't.
+      </p>
+      <div class="reveal flex flex-col sm:flex-row gap-4">
+        <a href="tel:9104058523" class="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded font-bold text-lg transition-all hover:shadow-[0_0_30px_rgba(204,31,31,0.4)] hover:-translate-y-1">
+          <svg class="ico w-5 h-5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Book Your VIP Detail
+        </a>
+        <a href="#services" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white px-8 py-4 rounded font-bold text-lg border border-white/10 transition-all hover:-translate-y-1">
+          View Our Services
+          <svg class="ico w-5 h-5" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section id="reviews" class="py-20 relative bg-background border-b border-white/5">
+  <div class="container mx-auto px-4 md:px-6">
+    <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+      <div class="reveal">
+        <h2 class="text-3xl md:text-4xl font-bold uppercase tracking-tight mb-2">Real Local <span class="text-primary">Trust</span></h2>
+        <p class="text-white/60">Don't just take our word for it. See what Wilmington is saying.</p>
+      </div>
+      <div class="reveal flex items-center gap-3 bg-card px-6 py-3 rounded border border-white/5">
+        <span class="text-4xl font-black">4.9</span>
+        <div class="flex flex-col">
+          <div class="flex text-primary">
+            <svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg>
+            <svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg>
+            <svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg>
+            <svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg>
+            <svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg>
+          </div>
+          <span class="text-xs text-white/50 uppercase tracking-wider font-bold">137 Google Reviews</span>
+        </div>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="reveal bg-card border border-white/5 p-8 rounded hover:border-primary/50 transition-colors">
+        <div class="flex text-primary mb-4">
+          <svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg><svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg><svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg><svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg><svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg>
+        </div>
+        <p class="text-lg font-medium text-white mb-6 leading-snug">"Great service, friendly staff, and fair pricing!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center font-bold text-white/80">J</div>
+          <div><p class="font-bold text-sm uppercase tracking-wide">Jake E.</p><p class="text-xs text-white/50">Verified Customer</p></div>
+        </div>
+      </div>
+      <div class="reveal bg-card border border-white/5 p-8 rounded hover:border-primary/50 transition-colors">
+        <div class="flex text-primary mb-4">
+          <svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg><svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg><svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg><svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg><svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg>
+        </div>
+        <p class="text-lg font-medium text-white mb-6 leading-snug">"No wait - and best prices in town!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center font-bold text-white/80">E</div>
+          <div><p class="font-bold text-sm uppercase tracking-wide">Elizabeth J.</p><p class="text-xs text-white/50">Verified Customer</p></div>
+        </div>
+      </div>
+      <div class="reveal bg-card border border-white/5 p-8 rounded hover:border-primary/50 transition-colors">
+        <div class="flex text-primary mb-4">
+          <svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg><svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg><svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg><svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg><svg class="ico w-4 h-4 fill-current" viewBox="0 0 24 24" stroke="none"><path d="M12 2l3 6.5 7 .5-5.5 4.5 1.7 6.9L12 17l-6.2 3.4L7.5 13.5 2 9l7-.5z"/></svg>
+        </div>
+        <p class="text-lg font-medium text-white mb-6 leading-snug">"Enjoyed the upgraded waiting area!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center font-bold text-white/80">C</div>
+          <div><p class="font-bold text-sm uppercase tracking-wide">Courtney S.</p><p class="text-xs text-white/50">Verified Customer</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services" class="py-24 relative overflow-hidden">
+  <div class="absolute top-0 right-0 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[120px] -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+  <div class="container mx-auto px-4 md:px-6 relative z-10">
+    <div class="reveal text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-4xl md:text-6xl font-black uppercase tracking-tighter mb-4">Our <span class="text-primary">Services</span></h2>
+      <p class="text-lg text-white/60">From quick hand washes to complete paint correction, we offer comprehensive care for every vehicle type.</p>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <!-- Exterior -->
+      <div class="reveal bg-card border border-white/5 rounded overflow-hidden flex flex-col group">
+        <div class="h-64 relative overflow-hidden">
+          <img src="images/service-exterior.jpg" alt="Exterior Detailing" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-card to-transparent"></div>
+          <div class="absolute bottom-4 left-6 flex items-center gap-3">
+            <div class="bg-primary p-2 rounded"><svg class="ico w-6 h-6 text-white" viewBox="0 0 24 24"><path d="M12 2s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div>
+            <h3 class="text-2xl font-bold uppercase tracking-tight">Exterior & Paint</h3>
+          </div>
+        </div>
+        <div class="p-6 flex-grow flex flex-col">
+          <ul class="space-y-4 mb-2 flex-grow" id="ext-list"></ul>
+        </div>
+      </div>
+      <!-- Interior -->
+      <div class="reveal bg-card border border-white/5 rounded overflow-hidden flex flex-col group">
+        <div class="h-64 relative overflow-hidden">
+          <img src="images/service-interior.jpg" alt="Interior Detailing" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-card to-transparent"></div>
+          <div class="absolute bottom-4 left-6 flex items-center gap-3">
+            <div class="bg-primary p-2 rounded"><svg class="ico w-6 h-6 text-white" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <h3 class="text-2xl font-bold uppercase tracking-tight">Interior & Detail</h3>
+          </div>
+        </div>
+        <div class="p-6 flex-grow flex flex-col">
+          <ul class="space-y-4 mb-2 flex-grow" id="int-list"></ul>
+        </div>
+      </div>
+      <!-- Specialty -->
+      <div class="reveal bg-card border border-white/5 rounded overflow-hidden flex flex-col group">
+        <div class="h-64 relative overflow-hidden bg-secondary flex items-center justify-center">
+          <div class="absolute inset-0 bg-black/40 z-10"></div>
+          <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 24px 24px;"></div>
+          <div class="relative z-20 flex flex-col items-center justify-center p-6 text-center">
+            <svg class="ico w-16 h-16 text-primary mb-4 opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500" viewBox="0 0 24 24"><path d="M5 17h14M6 17l1.5-5h9L18 17M7 12l1-4h8l1 4"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg>
+          </div>
+          <div class="absolute bottom-4 left-6 flex items-center gap-3 z-20">
+            <div class="bg-primary p-2 rounded"><svg class="ico w-6 h-6 text-white" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg></div>
+            <h3 class="text-2xl font-bold uppercase tracking-tight">Specialty Vehicles</h3>
+          </div>
+        </div>
+        <div class="p-6 flex-grow flex flex-col bg-card">
+          <p class="text-white/60 mb-6 italic">We don't just do cars. Bring in your heavy duty or recreational vehicles for the VIP treatment.</p>
+          <ul class="space-y-4 mb-2 flex-grow" id="spec-list"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery" class="py-24 bg-black border-t border-white/5 relative overflow-hidden">
+  <div class="absolute top-0 left-0 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[100px] -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+  <div class="container mx-auto px-4 md:px-6 relative z-10">
+    <div class="flex flex-col md:flex-row items-end justify-between gap-6 mb-12">
+      <div class="reveal">
+        <h2 class="text-4xl md:text-6xl font-black uppercase tracking-tighter mb-3">Our <span class="text-primary">Work</span></h2>
+        <p class="text-lg text-white/60 max-w-xl">Real cars, real results. Every vehicle gets the VIP treatment — from daily drivers to show cars.</p>
+      </div>
+      <a href="https://www.instagram.com/vip.auto.care/" target="_blank" rel="noreferrer" class="reveal inline-flex items-center gap-2 border border-white/20 hover:border-primary text-white/70 hover:text-white px-5 py-3 rounded font-bold text-sm uppercase tracking-wider transition-all hover:-translate-y-0.5">
+        <svg class="ico w-4 h-4" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+        Follow on Instagram
+      </a>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3" id="gallery-grid"></div>
+    <div class="mt-10 text-center">
+      <a href="https://www.instagram.com/vip.auto.care/" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 text-white/50 hover:text-primary transition-colors text-sm font-bold uppercase tracking-widest">
+        <svg class="ico w-4 h-4" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+        See more on Instagram @vip.auto.care
+        <svg class="ico w-4 h-4" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT / LOCATION ===== -->
+<section id="about" class="py-24 bg-black relative border-t border-white/5">
+  <div class="container mx-auto px-4 md:px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div class="reveal relative">
+        <div class="relative aspect-[4/3] rounded overflow-hidden border border-white/10 shadow-2xl">
+          <img src="images/shop.jpg" alt="V.I.P Auto Care Shop Exterior in Wilmington NC" loading="lazy" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+          <div class="absolute bottom-6 left-6">
+            <img src="images/logo.jpg" alt="VIP Logo" class="h-8 w-auto mb-2 opacity-90 rounded">
+            <p class="text-white/80 font-medium">A Wilmington Institution</p>
+          </div>
+        </div>
+        <div class="absolute -bottom-6 -right-6 w-48 h-48 bg-primary/20 blur-3xl -z-10 rounded-full"></div>
+      </div>
+      <div class="reveal">
+        <h2 class="text-4xl md:text-5xl font-black uppercase tracking-tighter mb-6 leading-tight">More Than Just <br><span class="text-primary">A Car Wash</span></h2>
+        <div class="space-y-6 text-lg text-white/70 mb-10">
+          <p>V.I.P Auto Care isn't a cold corporate chain or a greasy garage. We are a locally trusted, premium detailing destination that treats every vehicle—and every customer—like a VIP.</p>
+          <p>Our customers enjoy an <strong>upgraded waiting area</strong>, the <strong>best prices in town</strong>, and the peace of mind that comes from knowing their prized possessions are in expert hands.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div class="bg-card p-6 rounded border border-white/5 flex flex-col gap-4">
+            <div class="flex items-center gap-3 text-primary">
+              <svg class="ico w-6 h-6" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <h4 class="font-bold text-white uppercase tracking-wide">Location</h4>
+            </div>
+            <p class="text-white/80 leading-relaxed">6402 Market St<br>Wilmington, NC 28405</p>
+            <a href="https://maps.google.com/?q=6402+Market+St,+Wilmington,+NC+28405" target="_blank" rel="noreferrer" class="text-sm font-bold text-primary hover:text-white transition-colors uppercase tracking-wider mt-auto inline-flex items-center gap-1">
+              Get Directions <svg class="ico w-4 h-4" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </a>
+          </div>
+          <div class="bg-card p-6 rounded border border-white/5 flex flex-col gap-4">
+            <div class="flex items-center gap-3 text-primary">
+              <svg class="ico w-6 h-6" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <h4 class="font-bold text-white uppercase tracking-wide">Hours</h4>
+            </div>
+            <ul class="text-white/80 space-y-2">
+              <li class="flex justify-between border-b border-white/5 pb-2"><span>Mon - Sat</span><span class="font-medium text-white">10AM - 7PM</span></li>
+              <li class="flex justify-between pt-1"><span>Sunday</span><span class="font-medium text-white">12PM - 5PM</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOTTOM CTA ===== -->
+<section class="relative py-24 bg-primary overflow-hidden">
+  <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#000 2px, transparent 2px); background-size: 30px 30px;"></div>
+  <div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent"></div>
+  <div class="container mx-auto px-4 md:px-6 relative z-10 text-center">
+    <h2 class="reveal text-4xl md:text-6xl font-black uppercase tracking-tighter text-white mb-6">Ready for the VIP Treatment?</h2>
+    <p class="reveal text-xl text-white/90 mb-10 max-w-2xl mx-auto font-medium">Skip the wait and secure your spot. Call us directly to book your detail or ask about our packages.</p>
+    <div class="reveal">
+      <a href="tel:9104058523" class="inline-flex items-center justify-center gap-3 bg-black hover:bg-black/80 text-white px-10 py-5 rounded font-black text-2xl md:text-3xl transition-all hover:scale-105 active:scale-95 shadow-2xl">
+        <svg class="ico w-8 h-8 text-primary" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        (910) 405-8523
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-black py-12 border-t border-white/10 text-center md:text-left">
+  <div class="container mx-auto px-4 md:px-6">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8 border-b border-white/10 pb-8">
+      <div class="md:col-span-2">
+        <img src="images/logo.jpg" alt="V.I.P Auto Care" class="h-10 w-auto mb-6 mx-auto md:mx-0 opacity-80 rounded">
+        <p class="text-white/50 max-w-sm mx-auto md:mx-0">Premium auto detailing and car wash services in Wilmington, NC. We treat every vehicle like a VIP.</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-white uppercase tracking-wider mb-4">Quick Links</h4>
+        <ul class="space-y-2">
+          <li><a href="#services" class="text-white/50 hover:text-primary transition-colors">Services</a></li>
+          <li><a href="#gallery" class="text-white/50 hover:text-primary transition-colors">Gallery</a></li>
+          <li><a href="#reviews" class="text-white/50 hover:text-primary transition-colors">Reviews</a></li>
+          <li><a href="#about" class="text-white/50 hover:text-primary transition-colors">Location & Hours</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-white uppercase tracking-wider mb-4">Contact</h4>
+        <ul class="space-y-2 text-white/50">
+          <li class="hover:text-white transition-colors"><a href="tel:9104058523">(910) 405-8523</a></li>
+          <li>6402 Market St</li>
+          <li>Wilmington, NC 28405</li>
+        </ul>
+        <div class="flex items-center gap-4 mt-6 justify-center md:justify-start">
+          <a href="https://www.instagram.com/vip.auto.care/" target="_blank" rel="noreferrer" aria-label="Instagram" class="text-white/40 hover:text-primary transition-colors"><svg class="ico w-5 h-5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/p/VIP-Auto-Care-61550199819080/" target="_blank" rel="noreferrer" aria-label="Facebook" class="text-white/40 hover:text-primary transition-colors"><svg class="ico w-5 h-5" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-col md:flex-row justify-between items-center text-sm text-white/40">
+      <p>&copy; <span id="year"></span> V.I.P Auto Care. All rights reserved.</p>
+      <p class="mt-2 md:mt-0">Designed for VIPs.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Service lists
+  const ext = ['Hand Wash & Dry','Car Waxing','Clay Bar Treatment','Polishing','Buff & Wax','Scratch Removal','Paint Correction'];
+  const int = ['Auto Interior Vacuuming','Headlight Restoration Service','Wiper Blades Replacement','Deep Stain Removal','Leather Conditioning'];
+  const spec = ['Boats & Watercraft','RVs & Motorhomes','Commercial Vehicles','Fleet Washing','Motorcycles'];
+  const check = '<svg class="ico w-5 h-5 text-primary shrink-0 mt-0.5" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>';
+  function fill(id, arr){ document.getElementById(id).innerHTML = arr.map(i => `<li class="flex items-start gap-3">${check}<span class="text-white/80">${i}</span></li>`).join(''); }
+  fill('ext-list', ext); fill('int-list', int); fill('spec-list', spec);
+
+  // Gallery
+  const gallery = ['gallery1.png','gallery2.png','gallery3.png','gallery4.png','gallery5.png','gallery6.png','gallery7.png','gallery8.png','gallery9.png','gallery10.png','gallery11.png'];
+  document.getElementById('gallery-grid').innerHTML = gallery.map(g =>
+    `<div class="relative aspect-square overflow-hidden rounded group cursor-pointer">
+       <img src="images/${g}" alt="Vehicle detail at V.I.P Auto Care Wilmington" loading="lazy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+       <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+     </div>`).join('');
+
+  // Sticky header style
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) { header.className = 'fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-white/5 bg-black/90 backdrop-blur-lg py-3'; }
+    else { header.className = 'fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-white/5 bg-gradient-to-b from-black/80 to-transparent py-5'; }
+  });
+
+  // Mobile menu
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    const open = !mobileMenu.classList.contains('hidden');
+    if (open) { mobileMenu.classList.add('hidden'); mobileMenu.classList.remove('flex'); }
+    else { mobileMenu.classList.remove('hidden'); mobileMenu.classList.add('flex'); }
+  });
+  document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => { mobileMenu.classList.add('hidden'); mobileMenu.classList.remove('flex'); }));
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  // Hero reveals immediately
+  document.querySelectorAll('section:first-of-type .reveal').forEach((el,i) => setTimeout(()=>el.classList.add('in'), 100 + i*120));
+</script>
+</body>
+</html>
